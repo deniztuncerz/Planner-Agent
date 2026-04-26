@@ -6,6 +6,32 @@
 
 <br />
 
+## 📸 Sistem Ekran Görüntüleri
+
+<div align="center">
+  <img src="screenshots/dashboard-main.png" alt="Dashboard Genel Bakış" width="800"/>
+  <br/>
+  <em>Şekil 1: Merkezi Proje İzleme Paneli Genel Bakış</em>
+</div>
+
+<br />
+
+<div align="center">
+  <img src="screenshots/dashboard-details.png" alt="Dashboard Detaylı Görünüm" width="800"/>
+  <br/>
+  <em>Şekil 2: Proje Detayları ve İlerleme Durumları</em>
+</div>
+
+<br />
+
+<div align="center">
+  <img src="screenshots/dashboard-metrics.png" alt="Dashboard Metrikler" width="800"/>
+  <br/>
+  <em>Şekil 3: İşletme ve Performans Metrikleri</em>
+</div>
+
+
+
 ## 1. Proje Başlığı ve Kısa Açıklama
 
 **PLANNER-AGENT**, birden fazla bağımsız yazılım/SaaS projesinin aynı anda otonom olarak izlenmesini, durum tespitinin yapılmasını ve merkezi bir gösterge panelinde (dashboard) raporlanmasını sağlayan bütünleşik bir sistemdir. 
